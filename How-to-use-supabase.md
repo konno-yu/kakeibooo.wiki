@@ -71,7 +71,7 @@ SUPABASE_ANON_KEY=xxxxxxxxxxxxxxxxxxxxxxxx
 `DB_PASSWORD`と`PROJECT_REF`は管理者に聞いてください。
 
 ```
- $ supabase db remote set postgres://postgres:<YOUR_DB_PASSWORD>@db.<YOUR_PROJECT_REF>.supabase.co:5432/postgres
+ $ supabase db remote set postgres://postgres:<YOUR_DB_PASSWORD>@db.<YOUR_PROJECT_REF>.supabase.co:6543/postgres
 ```
 
 #### **2. データベースを編集する**
@@ -86,4 +86,5 @@ SUPABASE_ANON_KEY=xxxxxxxxxxxxxxxxxxxxxxxx
 
 続けて、この変更をリモートのデータベース（=`vercel`にデプロイしたアプリケーションが指すデータベース）にも反映するために `supabase db push`を叩きます。<br/>
 これでデータベースの編集〜リモートへの反映までが完了です。<br/>
+マイグレーションファイルは忘れずにコミットするようにしてください。<br/>
 ⚠️ **注意**：**この手順はまだ運用実績がないのでしっかり確認が必要です。**
